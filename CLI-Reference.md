@@ -13,7 +13,8 @@ Invoking `forensics2rust` launches the CLI or, via `forensics2rust gui`, the nat
 -f, --format <FORMAT>    table, csv, tsv, json, jsonl, html, html-vertical, markdown [default: table]
 -o, --out <PATH>         Destination file or directory path for output / exports [alias: --output]
 --custody <PATH>         Write SHA-256/SHA-512 custody manifest JSON to PATH (or enable sidecar beside --out)
---filter <EXPR>          GetNir filter expression (alias: --getnir)
+--filter <EXPR>          Tabular filter expression
+--query <EXPR>           Alias for tabular filter expression
 --sort <SPEC>            Comma-separated sort specification (e.g. "timestamp:desc,event_id:asc" or "-timestamp")
 --columns <COLS>         Comma-separated column IDs to project
 --limit <LIMIT>          Maximum number of table rows to return
@@ -42,7 +43,7 @@ Invoking `forensics2rust` launches the CLI or, via `forensics2rust gui`, the nat
 ## 3. Common Examples
 
 ```powershell
-# Offline Security EVTX logon & process triage filtered via GetNir
+# Offline Security EVTX logon & process triage filtered via GuapQuery
 forensics2rust evtx logon --source .\evidence\evtx --filter "event_id == 4624" --format json
 forensics2rust evtx process --source .\evidence\evtx --sort "timestamp:desc" --limit 50
 

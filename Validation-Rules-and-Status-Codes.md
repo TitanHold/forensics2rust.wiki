@@ -4,7 +4,7 @@
 
 `forensics2rust` never panics on truncated, malformed, or hostile forensic artifacts:
 - **Graceful Degradation**: Truncated `.evtx`, `regf`/`hbin`, ESE `SRUDB.dat`, `.pf`, `.lnk`, `MDMP`, or UTF-16LE `Report.wer` files return structured error diagnostics or empty/partial tables without crashing CLI pipelines.
-- **Filter / Sort Validation**: Invalid `--filter` (`GetNirQuery`) syntax or unknown `--sort` column identifiers fail early with clear stderr errors and non-zero exit status rather than silently ignoring filter constraints.
+- **Filter / Sort Validation**: Invalid `--filter` (`GuapQuery`) syntax or unknown `--sort` column identifiers fail early with clear stderr errors and non-zero exit status rather than silently ignoring filter constraints.
 - **Permission & Platform Fallbacks**: Running Windows live-only collectors (e.g., Security EVTX without admin rights or VSS/WMI on non-Windows hosts) returns structured capability diagnostics or points to `--source <PATH>` offline mode (`forensics2rust diag`).
 
 ---
