@@ -21,6 +21,6 @@
 
 ### Project Links
 - [Main Repository](https://github.com/adpaolucci/forensics2rust)
-- [Project Hub (`guap.ca`)](https://forensics2rust.guap.ca)
+- [Project Hub (`guap.ca`)](https://guap.ca/forensics2rust/)
 - [Releases & Checksums](https://github.com/adpaolucci/forensics2rust/releases)
 - [Security Advisories](https://github.com/adpaolucci/forensics2rust/security)
