@@ -1,6 +1,6 @@
 # MCP Server Guide (`forensics2rust-mcp`)
 
-`forensics2rust-mcp` exposes all **45 DFIR views** over newline-delimited **JSON-RPC 2.0 `stdio` (`2024-11-05`)** via `guap-mcp`. Every single endpoint is **strictly read-only** (`readOnlyHint: true`, zero mutating endpoints exist in the suite).
+`forensics2rust-mcp` exposes all **45 DFIR views** over newline-delimited **JSON-RPC 2.0 `stdio` (`2024-11-05`)** via `guap-mcp`, accessible either via `forensics2rust mcp` or the standalone **`forensics2rust-mcp`** executable (one of the suite's 4 shipped binaries alongside `forensics2rust`, `forensics2rust-win32`, and `forensics2rust-iced`). Every single endpoint is **strictly read-only** (`readOnlyHint: true`, zero mutating endpoints exist in the suite).
 
 ---
 
@@ -10,16 +10,18 @@
 {
   "mcpServers": {
     "forensics2rust": {
-      "command": "forensics2rust",
-      "args": ["mcp"]
+      "command": "forensics2rust-mcp",
+      "args": []
     }
   }
 }
 ```
 
-Inspect the complete JSON Schema manifest directly from the CLI:
+Inspect the complete JSON Schema manifest directly from either binary:
 
 ```powershell
+forensics2rust-mcp --tools
+# or via the unified CLI
 forensics2rust mcp --tools
 ```
 
