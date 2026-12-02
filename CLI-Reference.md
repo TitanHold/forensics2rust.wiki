@@ -29,7 +29,7 @@ Invoking `forensics2rust` launches the CLI or, via `forensics2rust gui`, the nat
 - **`diag`** — Inspect platform, elevation, and artifact readiness diagnostics.
 - **`export`** *(alias: `report`)* — Export single tool or category/suite bundle with SHA-256/SHA-512 custody manifest.
 - **`diff`** — Compare two offline forensic runs for any tool using `TableTextCompare`.
-- **`mcp`** — Run the strictly read-only JSON-RPC 2.0 `stdio` MCP server or print the 45-tool schema (`mcp --tools`).
+- **`mcp`** — Run the strictly read-only JSON-RPC 2.0 `stdio` MCP server (`PolicyMode::ReadOnlyOnly`, pre-execution JSON Schema validation, `capabilities.experimental.guapRollback = true` failing closed with `-32003`) or print the 45-tool schema (`mcp --tools`).
 - **`gui`** — Launch the native Win32 (`forensics2rust-win32`) or Iced (`forensics2rust-iced`) GUI.
 - **`evtx`** — 14 Windows Event Log (EVTX) DFIR views (`all`, `legacy`, `channels`, `sources`, `logon`, `uptime`, `wifi`, `defender`, `timeline`, `rdp`, `powershell`, `process`, `tasks`, `usb`).
 - **`hive`** — 6 Registry Hive tools (`scan`, `diff`, `offline`, `find`, `export`, `watch`).
