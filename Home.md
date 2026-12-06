@@ -1,5 +1,7 @@
 # `forensics2rust` Project Wiki
 
+> **Status: Active Development — Not Ready for Public Use.** This project is under active pre-release development; APIs, CLI flags, schemas, and packaging may change without notice.
+
 Welcome to the official documentation hub for **`forensics2rust` (`v0.1.0`)** — a **45-tool pure-Rust, strictly read-only Windows Digital Forensics & Incident Response (DFIR) suite** covering Event Logs (`evtx`), Registry Hives (`hive`), ESE / SRUM telemetry (`srum`), Execution & Shell Artifacts (`artifacts`), Minidump / WER Crashes (`crash`), and Security Posture (`posture`), paired with Dual Native GUIs (`forensics2rust-win32` + `forensics2rust-iced`) and a 45-tool read-only MCP server (`forensics2rust-mcp`).
 
 - **Repository:** <https://github.com/adpaolucci/forensics2rust>
