@@ -12,6 +12,16 @@ Welcome to the official documentation hub for **`forensics2rust` (`v0.1.0`)** â€
 
 > **Platform Support:** Windows (`x86_64`) and Linux (`x86_64`). macOS is currently not supported for the time being.
 
+<!-- GUAP-ALPHA-START -->
+## v1 Alpha Pre-Release & Screenshots
+
+- **Initial v1 Alpha Release (`2026.12.15-ff37`)**: [Forensics2Rust v1 Alpha (2026.12.15-ff37)](https://github.com/TitanHold/forensics2rust/releases/tag/2026.12.15-ff37) *(Windows `x86_64` static CRT + Linux `x86_64`; macOS not currently supported; Windows Sandbox verified `20/20`)*.
+
+| Native Win32 (`forensics2rust-win32.exe`) | Cross-Platform Iced 0.14 (`forensics2rust-iced`) |
+| :---: | :---: |
+| ![forensics2rust Win32 GUI](https://raw.githubusercontent.com/TitanHold/forensics2rust/main/docs/screenshots/forensics2rust-win32.png) | ![forensics2rust Iced GUI](https://raw.githubusercontent.com/TitanHold/forensics2rust/main/docs/screenshots/forensics2rust-iced.png) |
+<!-- GUAP-ALPHA-END -->
+
 ---
 
 ## Core Design Goals
