@@ -1,1 +1,1 @@
-**forensics2rust** (`v0.1.0`) • GUAP Ecosystem (`guap.ca`) • 12 Crates • 45 Read-Only DFIR Tools • `guap-kit` Powered • Rust 2024 Edition • Apache-2.0 License • [Repository](https://github.com/TitanHold/forensics2rust)
+**forensics2rust** (`v0.1.0`, Alpha) • [guap.ca/forensics2rust/](https://guap.ca/forensics2rust/) • 12 Crates • 45 Read-Only DFIR Tools • `guap-kit` Powered • Rust 2024 Edition (`1.89+`) • Apache-2.0 • [Repository](https://github.com/TitanHold/forensics2rust) • [Security Policy](https://github.com/TitanHold/forensics2rust/blob/main/SECURITY.md)
