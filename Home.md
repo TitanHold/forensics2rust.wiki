@@ -10,13 +10,15 @@ Welcome to the official documentation hub for **`forensics2rust` (`v0.1.0`)** â€
 - **Current Version:** `0.1.0` (`Rust 2024 Edition`, 12 crates, integrated with `guap-kit`)
 - **License:** Apache-2.0
 
+> **Platform Support:** Windows (`x86_64`) and Linux (`x86_64`). macOS is currently not supported for the time being.
+
 ---
 
 ## Core Design Goals
 
 1. **Strictly Read-Only DFIR Guarantee:** Every CLI view and all 45 MCP tools are strictly read-only (`readOnlyHint: true`, zero mutating endpoints). `forensics2rust-mcp` enforces pre-execution JSON Schema validation (`-32602` after `-32003` policy checks; supporting dynamic `srum.db` columns and union `query`/`sort` schemas) and advertises `capabilities.experimental.guapRollback = true` while permanently failing `guap/rollback` closed with `-32003` (`ReadOnlyOnly`).
 2. **Live Windows Triage + Offline Image Parity:** Run seamlessly against the live Windows host *or* offline mounted images / triage directories via `--source <PATH>` (`--offline`).
-3. **Zero Heavy Runtimes & Virtualized RDP Performance:** No Electron, WebView2, or .NET required; native Win32 virtual `SysListView32` (`LVS_OWNERDATA`) renders large EVTX/Registry datasets over RDP without GPU acceleration, while `forensics2rust-iced` runs identically on Windows, Linux, and macOS.
+3. **Zero Heavy Runtimes & Virtualized RDP Performance:** No Electron, WebView2, or .NET required; native Win32 virtual `SysListView32` (`LVS_OWNERDATA`) renders large EVTX/Registry datasets over RDP without GPU acceleration, while `forensics2rust-iced` runs identically on Windows and Linux.
 4. **Tamper-Evident Evidence Outputs:** Supports 7 `guap-export` formats (`csv`, `tsv`, `json`, `jsonl`, `html`, `html-vertical`, `markdown`) with automatic CWE-1236 formula neutralization and dual SHA-256 + SHA-512 Merkle `CustodyManifest` generation (`--custody`).
 
 ---

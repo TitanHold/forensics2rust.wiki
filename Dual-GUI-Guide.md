@@ -5,7 +5,7 @@
 | Surface | `forensics2rust-win32` | `forensics2rust-iced` |
 | :--- | :--- | :--- |
 | **UI Technology** | Native Win32 Common Controls (`winsafe` + `LVS_OWNERDATA`) | `iced 0.14` (`wgpu` + `tiny-skia` software fallback) |
-| **Platforms** | Windows (`x86_64`) | Windows, Linux, macOS |
+| **Platforms** | Windows (`x86_64`) | Windows, Linux |
 | **RDP / Elevated Admin Safety** | 100% GDI / ComCtl v6 — zero GPU, WebView2, or Electron overhead | Software rasterization (`tiny-skia`) when GPU unavailable |
 | **Navigation** | Grouped DFIR catalog (`evtx`, `hive`, `srum`, `artifacts`, `crash`, `posture`) across all 45 views | Category/tool switcher with pagination & dark/light theme |
 | **Filtering & Sorting** | Live `GuapQuery` expression bar + sortable virtual `SysListView32` headers | `IcedDataGrid` filter bar + multi-column sorting |
@@ -17,7 +17,7 @@
 ## Launching the Desktop Consoles
 
 ```powershell
-# Launch platform default GUI (forensics2rust-win32 on Windows; forensics2rust-iced on Linux/macOS)
+# Launch platform default GUI (forensics2rust-win32 on Windows; forensics2rust-iced on Linux)
 forensics2rust gui
 
 # Launch Iced explicitly on Windows

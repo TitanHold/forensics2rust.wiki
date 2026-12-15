@@ -1,6 +1,6 @@
 # CLI Reference (`forensics2rust`)
 
-Invoking `forensics2rust` launches the CLI or, via `forensics2rust gui`, the native desktop UI (`forensics2rust-win32` on Windows, `forensics2rust-iced` on Linux/macOS or via `--iced`).
+Invoking `forensics2rust` launches the CLI or, via `forensics2rust gui`, the native desktop UI (`forensics2rust-win32` on Windows, `forensics2rust-iced` on Linux or via `--iced`).
 
 ---
 
