@@ -1,6 +1,6 @@
 # Workspace Architecture (`forensics2rust`)
 
-`forensics2rust` is a modular **12-crate Cargo workspace** (`edition = "2024"`, MSRV `1.89+`, resolver `2`) layered on **`guap-kit`** (`guap-table`, `guap-export`, `guap-mcp`, `guap-gui-win32`, `guap-gui-iced`).
+`forensics2rust` is a modular **12-crate Cargo workspace** (`edition = "2024"`, MSRV `1.92+`, resolver `2`) layered on **`guap-kit`** (`guap-table`, `guap-export`, `guap-mcp`, `guap-gui-win32`, `guap-gui-iced`).
 
 ```mermaid
 flowchart LR

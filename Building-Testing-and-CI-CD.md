@@ -2,7 +2,7 @@
 
 ## Prerequisites
 
-- **Rust `1.89+`** (`edition = "2024"`, workspace resolver `2`).
+- **Rust `1.92+`** (`edition = "2024"`, workspace resolver `2`).
 - **`guap-kit` Sibling Workspace**: Checked out at `../guap-kit` alongside `forensics2rust`.
 
 > **Platform Support:** Windows (`x86_64`) and Linux (`x86_64`). macOS is currently not supported for the time being.
